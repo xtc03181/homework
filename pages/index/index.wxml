@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="quote-card">
+    <view class="quote-title">今日灵感</view>
+    <view class="quote-content">"{{quote}}"</view>
+    <view class="quote-author">—— {{author}}</view>
+    <button class="refresh-btn" size="mini" bindtap="fetchQuote">换一句</button>
+  </view>
+
+  <view class="note-section">
+    <view class="section-title">我的备忘录</view>
+    
+    <view class="input-area">
+      <input class="note-input" placeholder="写下今天的想法..." value="{{inputValue}}" bindinput="onInput" />
+      <button class="add-btn" size="mini" bindtap="addNote">记录</button>
+    </view>
+
+    <scroll-view scroll-y="true" class="note-list">
+      <block wx:for="{{noteList}}" wx:key="index">
+        <view class="note-item">
+          <text>{{item.content}}</text>
+          <text class="note-time">{{item.time}}</text>
+          <icon type="clear" size="16" color="#ccc" data-index="{{index}}" bindtap="deleteNote"/>
+        </view>
+      </block>
+      <view wx:if="{{noteList.length === 0}}" class="empty-tip">暂无笔记，记录一下吧~</view>
+    </scroll-view>
+  </view>
+</view>

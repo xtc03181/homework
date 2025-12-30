@@ -1,0 +1,117 @@
+page {
+  background-color: #f6f7f9;
+  height: 100%;
+}
+
+.container {
+  padding: 30rpx;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 灵感卡片样式 */
+.quote-card {
+  background: white;
+  padding: 40rpx;
+  border-radius: 20rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+  margin-bottom: 40rpx;
+  text-align: center;
+}
+
+.quote-title {
+  font-size: 24rpx;
+  color: #888;
+  margin-bottom: 20rpx;
+  letter-spacing: 2rpx;
+}
+
+.quote-content {
+  font-size: 34rpx;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  line-height: 1.6;
+}
+
+.quote-author {
+  font-size: 26rpx;
+  color: #666;
+  text-align: right;
+  margin-bottom: 30rpx;
+}
+
+.refresh-btn {
+  background-color: #eaf2ff;
+  color: #2b7de9;
+  border-radius: 30rpx;
+  font-weight: normal;
+}
+
+/* 笔记区域样式 */
+.note-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* 防止溢出 */
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  gap: 20rpx;
+  margin-bottom: 30rpx;
+}
+
+.note-input {
+  flex: 1;
+  background: white;
+  height: 80rpx;
+  border-radius: 10rpx;
+  padding: 0 20rpx;
+  font-size: 28rpx;
+}
+
+.add-btn {
+  height: 80rpx;
+  line-height: 80rpx;
+  background-color: #2b7de9;
+  color: white;
+  border-radius: 10rpx;
+}
+
+.note-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.note-item {
+  background: white;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-time {
+  font-size: 22rpx;
+  color: #999;
+  margin-left: 20rpx;
+}
+
+.empty-tip {
+  text-align: center;
+  color: #ccc;
+  font-size: 26rpx;
+  margin-top: 50rpx;
+}
